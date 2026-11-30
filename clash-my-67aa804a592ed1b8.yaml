@@ -1,6 +1,6 @@
-# 30-day temporary subscription - Malaysia only (40 nodes)
+# 30-day temporary subscription - Malaysia only (40 nodes) v2
 # Expires: 2026-12-30 16:05 JST - file will be deleted, updates will stop
-# Source snapshot: freenode.biz Malaysia, taken 2026-11-30
+# Source snapshot: freenode.biz Malaysia, taken 2026-11-30; v2 fixes VLESS path/fingerprint parsing
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -16,9 +16,10 @@ proxies:
   tls: true
   servername: gogo.vks.dpdns.org
   ws-opts:
-    path: /fp=chrome
+    path: /
     headers:
       Host: gogo.vks.dpdns.org
+  client-fingerprint: chrome
 - name: MY-02
   type: vless
   server: 382218.xyz
@@ -43,9 +44,10 @@ proxies:
   tls: true
   servername: gogo.onetap.qzz.io
   ws-opts:
-    path: /fp=chrome
+    path: /
     headers:
       Host: gogo.onetap.qzz.io
+  client-fingerprint: chrome
 - name: MY-04
   type: trojan
   server: oplosgru-c.catcat321.com
@@ -90,9 +92,10 @@ proxies:
   tls: true
   servername: gogo.vks.dpdns.org
   ws-opts:
-    path: /fp=chrome
+    path: /
     headers:
       Host: gogo.vks.dpdns.org
+  client-fingerprint: chrome
 - name: MY-08
   type: ss
   server: 95.40.39.83
@@ -147,9 +150,10 @@ proxies:
   tls: true
   servername: gogo.wknm.qzz.io
   ws-opts:
-    path: /fp=chrome
+    path: /
     headers:
       Host: gogo.wknm.qzz.io
+  client-fingerprint: chrome
 - name: MY-13
   type: vless
   server: platform101.golnamakcert.top
@@ -412,7 +416,6 @@ proxies:
   network: ws
   tls: true
   servername: vpn.cintaku.qzz.io
-  client-fingerprint: unsafe
   ws-opts:
     path: /vlessws
     headers:
